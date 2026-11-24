@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T17:13:27.909Z",
+  "generated_at": "2026-11-24T16:56:40.578Z",
   "total_landlords": 28,
   "scored_landlords": 5,
   "weights": {
@@ -61,7 +61,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.0791,
+          "raw_value": 0.0633,
           "percentile": 75,
           "weighted": 22.5
         },
@@ -103,7 +103,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.1956,
+          "raw_value": 0.1754,
           "percentile": 25,
           "weighted": 7.5
         },
@@ -129,7 +129,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 45,
+        "dbi_complaints": 42,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
@@ -145,7 +145,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.1165,
+          "raw_value": 0.0776,
           "percentile": 50,
           "weighted": 15
         },
@@ -171,7 +171,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 12,
+        "dbi_complaints": 8,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
@@ -187,7 +187,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.0369,
+          "raw_value": 0.0316,
           "percentile": 100,
           "weighted": 30
         },
