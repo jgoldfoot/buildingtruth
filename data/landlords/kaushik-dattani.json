@@ -25,10 +25,116 @@
   ],
   "dbi_complaints": [
     {
-      "complaint_number": "201447244",
-      "item_sequence_number": "596148",
-      "primary_key": "201447244-596148",
-      "date_filed": "2014-01-15T00:00:00.000",
+      "complaint_number": "201625011",
+      "primary_key": "201625011",
+      "date_filed": "2016-07-01T00:00:00.000",
+      "block": "3616",
+      "lot": "009",
+      "street_number": "3224",
+      "street_name": "22nd",
+      "street_suffix": "St",
+      "status": "not active",
+      "receiving_division": "Building Inspection Division",
+      "assigned_division": "Building Inspection Division",
+      "neighborhoods_analysis_boundaries": "Mission",
+      "code_violation_desc": "You have failed to comply with a Notice of Violation dated July 1,2016, therefore this department has initiated abatement proceedings against the property. Monthly monitoring fee applies. Code/Section #: 102A",
+      "supervisor_district": "9",
+      "zipcode": "94110",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -122.419552248,
+          37.75552738
+        ]
+      },
+      "point_source": "eas_address_point",
+      "data_as_of": "2026-11-29T05:05:20.000",
+      ":@computed_region_yftq_j783": "2",
+      ":@computed_region_jx4q_fizf": "7",
+      ":@computed_region_ajp5_b2md": "20",
+      ":@computed_region_bh8s_q3mv": "28859",
+      ":@computed_region_jwn9_ihcz": "53",
+      ":@computed_region_6qbp_sg9q": "53",
+      ":@computed_region_qgnn_b9vv": "3",
+      ":@computed_region_26cr_cadq": "2",
+      ":@computed_region_rxqg_mtj9": "7"
+    },
+    {
+      "complaint_number": "201620383",
+      "primary_key": "201620383",
+      "date_filed": "2016-05-27T00:00:00.000",
+      "block": "3616",
+      "lot": "009",
+      "street_number": "3224",
+      "street_name": "22nd",
+      "street_suffix": "St",
+      "status": "not active",
+      "receiving_division": "Building Inspection Division",
+      "assigned_division": "Building Inspection Division",
+      "neighborhoods_analysis_boundaries": "Mission",
+      "code_violation_desc": "A portion of foundation has been dislodged and has compromised the structural foundation support for the rear of the building. During the removal/demolition of a first floor concrete wall at adjacent building  at 2578/2598 Mission St. the foundation of your building at rear wall has been damaged and dislodged from its location. This has resulted in the foundation support for the building being compromised. Siding is also in poor condition at rear and side walls.  $52 Monthly monitoring fee.",
+      "supervisor_district": "9",
+      "zipcode": "94110",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -122.419552248,
+          37.75552738
+        ]
+      },
+      "point_source": "eas_address_point",
+      "data_as_of": "2026-11-29T05:05:20.000",
+      ":@computed_region_yftq_j783": "2",
+      ":@computed_region_jx4q_fizf": "7",
+      ":@computed_region_ajp5_b2md": "20",
+      ":@computed_region_bh8s_q3mv": "28859",
+      ":@computed_region_jwn9_ihcz": "53",
+      ":@computed_region_6qbp_sg9q": "53",
+      ":@computed_region_qgnn_b9vv": "3",
+      ":@computed_region_26cr_cadq": "2",
+      ":@computed_region_rxqg_mtj9": "7"
+    },
+    {
+      "complaint_number": "200732938",
+      "primary_key": "200732938",
+      "date_filed": "2007-11-29T00:00:00.000",
+      "block": "3616",
+      "lot": "009",
+      "street_number": "3224",
+      "street_name": "22nd",
+      "street_suffix": "St",
+      "status": "not active",
+      "receiving_division": "Plumbing Inspection Division",
+      "assigned_division": "Plumbing Inspection Division",
+      "neighborhoods_analysis_boundaries": "Mission",
+      "unsafe_building": "Y",
+      "code_violation_desc": "Sewage is seeping from your building into neighbor's basement. Storm downspouts and leaders maybe clogged. CPC 101.4.1.2 & 101.5.5.",
+      "supervisor_district": "9",
+      "zipcode": "94110",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -122.419552248,
+          37.75552738
+        ]
+      },
+      "point_source": "eas_address_point",
+      "data_as_of": "2026-11-29T05:05:20.000",
+      ":@computed_region_yftq_j783": "2",
+      ":@computed_region_jx4q_fizf": "7",
+      ":@computed_region_ajp5_b2md": "20",
+      ":@computed_region_bh8s_q3mv": "28859",
+      ":@computed_region_jwn9_ihcz": "53",
+      ":@computed_region_6qbp_sg9q": "53",
+      ":@computed_region_qgnn_b9vv": "3",
+      ":@computed_region_26cr_cadq": "2",
+      ":@computed_region_rxqg_mtj9": "7"
+    },
+    {
+      "complaint_number": "201319651",
+      "item_sequence_number": "565004",
+      "primary_key": "201319651-565004",
+      "date_filed": "2013-08-23T00:00:00.000",
       "block": "3611",
       "lot": "001",
       "street_number": "3305",
@@ -38,8 +144,8 @@
       "receiving_division": "Housing Inspection Services",
       "assigned_division": "Housing Inspection Services",
       "nov_category_description": "building section",
-      "item": "window sash frame (1001(h),708 hc) nuisance (401(2) (1001(d) hc",
-      "nov_item_description": "unit #3305: for the window located in the bathroom, the window sash frame shall operate smoothly. on the date of inspection, the window opened properly but would not close with ease.",
+      "item": "this notice includes violations for the areas noted.",
+      "nov_item_description": "this notice of violation describes violations found at the subject property, located at 3305 20th street.",
       "neighborhoods_analysis_boundaries": "Mission",
       "supervisor_district": "9",
       "zipcode": "94110",
@@ -51,7 +157,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-11-28T05:01:39.000",
+      "data_as_of": "2026-11-29T05:05:20.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -64,8 +170,8 @@
     },
     {
       "complaint_number": "202313733",
-      "item_sequence_number": "1382204",
-      "primary_key": "202313733-1382204",
+      "item_sequence_number": "1382208",
+      "primary_key": "202313733-1382208",
       "date_filed": "2023-09-22T00:00:00.000",
       "block": "3611",
       "lot": "001",
@@ -75,9 +181,47 @@
       "status": "active",
       "receiving_division": "Housing Inspection Services",
       "assigned_division": "Housing Inspection Services",
+      "nov_category_description": "other section",
+      "item": "inspector comments",
+      "nov_item_description": "it is the property owner's responsibility to be present or direct his/her representative to attend, the reinspection as scheduled on this notice of violation for the purpose of providing entry to the inspector of those areas cited within this notice. if the property owner cannot attend the scheduled reinspection (as specified on this notice) it is his/her responsibility to secure a different inspection date and time with the inspector. your cooperation is appreciated.",
+      "neighborhoods_analysis_boundaries": "Mission",
+      "supervisor_district": "9",
+      "zipcode": "94110",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -122.415033066,
+          37.758773373
+        ]
+      },
+      "point_source": "eas_address_point",
+      "data_as_of": "2026-11-29T05:05:20.000",
+      ":@computed_region_yftq_j783": "2",
+      ":@computed_region_jx4q_fizf": "7",
+      ":@computed_region_ajp5_b2md": "20",
+      ":@computed_region_bh8s_q3mv": "28859",
+      ":@computed_region_jwn9_ihcz": "53",
+      ":@computed_region_6qbp_sg9q": "53",
+      ":@computed_region_qgnn_b9vv": "3",
+      ":@computed_region_26cr_cadq": "2",
+      ":@computed_region_rxqg_mtj9": "7"
+    },
+    {
+      "complaint_number": "201319651",
+      "item_sequence_number": "565008",
+      "primary_key": "201319651-565008",
+      "date_filed": "2013-08-23T00:00:00.000",
+      "block": "3611",
+      "lot": "001",
+      "street_number": "3305",
+      "street_name": "20th",
+      "street_suffix": "St",
+      "status": "not active",
+      "receiving_division": "Housing Inspection Services",
+      "assigned_division": "Housing Inspection Services",
       "nov_category_description": "building section",
-      "item": "this notice includes violations for the areas noted.",
-      "nov_item_description": "inspector yee performed a routine safety inspection of public and common areas. chapters 1, 2, & 3 of the san francisco housing code require that the department of building inspection perform periodic health & safety inspections of residential property. this routine inspection was conducted to assure that all requirements have been met per attached routine inspection checklist. please email all photos and documents if you cannot meet in person. 3305 20th",
+      "item": "repair window sash frame (1001(h),708 hc)",
+      "nov_item_description": "make necessary repairs/replacements to deteriorated window sashes at unit windows.",
       "neighborhoods_analysis_boundaries": "Mission",
       "supervisor_district": "9",
       "zipcode": "94110",
@@ -89,7 +233,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-11-28T05:01:39.000",
+      "data_as_of": "2026-11-29T05:05:20.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -101,71 +245,31 @@
       ":@computed_region_rxqg_mtj9": "7"
     },
     {
-      "complaint_number": "201319651",
-      "item_sequence_number": "565007",
-      "primary_key": "201319651-565007",
-      "date_filed": "2013-08-23T00:00:00.000",
-      "block": "3611",
-      "lot": "001",
-      "street_number": "3305",
-      "street_name": "20th",
+      "complaint_number": "201625011",
+      "primary_key": "201625011",
+      "date_filed": "2016-07-01T00:00:00.000",
+      "block": "3616",
+      "lot": "009",
+      "street_number": "3224",
+      "street_name": "22nd",
       "street_suffix": "St",
       "status": "not active",
-      "receiving_division": "Housing Inspection Services",
-      "assigned_division": "Housing Inspection Services",
-      "nov_category_description": "interior surfaces section",
-      "item": "repair floor covering (1001b,j,o hc)",
-      "nov_item_description": "make necessary repairs/replacements to deteriorated floor covering (linoleum) at bathroom floors.",
+      "receiving_division": "Building Inspection Division",
+      "assigned_division": "Building Inspection Division",
       "neighborhoods_analysis_boundaries": "Mission",
+      "work_without_permit": "Y",
+      "code_violation_desc": "Since the collapse of a section of a foundation of the North property line on May 26, 2016, the unsafe condition continues to exist. The mitigation measures documented on permit application # 201606069153 have yet to be performed.  Code/Section #: 102",
       "supervisor_district": "9",
       "zipcode": "94110",
       "location": {
         "type": "Point",
         "coordinates": [
-          -122.415033066,
-          37.758773373
+          -122.419552248,
+          37.75552738
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-11-28T05:01:39.000",
-      ":@computed_region_yftq_j783": "2",
-      ":@computed_region_jx4q_fizf": "7",
-      ":@computed_region_ajp5_b2md": "20",
-      ":@computed_region_bh8s_q3mv": "28859",
-      ":@computed_region_jwn9_ihcz": "53",
-      ":@computed_region_6qbp_sg9q": "53",
-      ":@computed_region_qgnn_b9vv": "3",
-      ":@computed_region_26cr_cadq": "2",
-      ":@computed_region_rxqg_mtj9": "7"
-    },
-    {
-      "complaint_number": "201319651",
-      "item_sequence_number": "565005",
-      "primary_key": "201319651-565005",
-      "date_filed": "2013-08-23T00:00:00.000",
-      "block": "3611",
-      "lot": "001",
-      "street_number": "3305",
-      "street_name": "20th",
-      "street_suffix": "St",
-      "status": "not active",
-      "receiving_division": "Housing Inspection Services",
-      "assigned_division": "Housing Inspection Services",
-      "nov_category_description": "interior surfaces section",
-      "item": "eliminate mold/mildew on ceiling (1301,1001b(13),1306 hc)",
-      "nov_item_description": "eliminate mold/mildew formation from bathroom ceiling.",
-      "neighborhoods_analysis_boundaries": "Mission",
-      "supervisor_district": "9",
-      "zipcode": "94110",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.415033066,
-          37.758773373
-        ]
-      },
-      "point_source": "eas_address_point",
-      "data_as_of": "2026-11-28T05:01:39.000",
+      "data_as_of": "2026-11-29T05:05:20.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -307,42 +411,42 @@
     }
   ],
   "score": {
-    "composite_score": 80,
+    "composite_score": 73.3,
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
-        "raw_value": 0.0413,
+        "raw_value": 0.0422,
         "percentile": 100,
         "weighted": 30
       },
       "eviction_rate": {
         "raw_value": 0,
-        "percentile": 75,
-        "weighted": 18.75
+        "percentile": 66.7,
+        "weighted": 16.67
       },
       "rent_board_petitions": {
         "raw_value": 0,
-        "percentile": 75,
-        "weighted": 15
+        "percentile": 66.7,
+        "weighted": 13.33
       },
       "complaint_density": {
         "raw_value": 0,
-        "percentile": 75,
-        "weighted": 11.25
+        "percentile": 66.7,
+        "weighted": 10
       },
       "permit_investment": {
         "raw_value": 0.3191,
-        "percentile": 50,
-        "weighted": 5
+        "percentile": 33.3,
+        "weighted": 3.33
       }
     },
     "record_counts": {
-      "dbi_complaints": 4,
+      "dbi_complaints": 7,
       "eviction_notices": 0,
       "rent_board_petitions": 0,
       "three_eleven_cases": 0,
       "building_permits": 3
     },
-    "scored_at": "2026-11-28T14:57:50.536Z"
+    "scored_at": "2026-11-29T14:56:21.580Z"
   }
 }
