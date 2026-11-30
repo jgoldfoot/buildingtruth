@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T14:56:21.577Z",
+  "generated_at": "2026-11-30T18:11:35.886Z",
   "total_landlords": 28,
-  "scored_landlords": 4,
+  "scored_landlords": 1,
   "weights": {
     "dbi_violations": 0.3,
     "eviction_rate": 0.25,
@@ -11,171 +11,45 @@
   },
   "leaderboard": [
     {
-      "id": "robert-imhoff",
-      "name": "Robert Imhoff / Landmark Realty",
-      "slug": "robert-imhoff",
-      "total_units": 3,
-      "composite_score": 26.7,
-      "insufficient_data": false,
-      "signals": {
-        "dbi_violations": {
-          "raw_value": 0.1777,
-          "percentile": 0,
-          "weighted": 0
-        },
-        "eviction_rate": {
-          "raw_value": 0,
-          "percentile": 33.3,
-          "weighted": 8.33
-        },
-        "rent_board_petitions": {
-          "raw_value": 0,
-          "percentile": 33.3,
-          "weighted": 6.67
-        },
-        "complaint_density": {
-          "raw_value": 0,
-          "percentile": 33.3,
-          "weighted": 5
-        },
-        "permit_investment": {
-          "raw_value": 1.1611,
-          "percentile": 66.7,
-          "weighted": 6.67
-        }
-      },
-      "record_counts": {
-        "dbi_complaints": 43,
-        "eviction_notices": 0,
-        "rent_board_petitions": 0,
-        "three_eleven_cases": 0,
-        "building_permits": 7
-      }
-    },
-    {
       "id": "trinity-properties",
       "name": "Trinity Properties",
       "slug": "trinity-properties",
       "total_units": 2,
-      "composite_score": 30,
+      "composite_score": 50,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.0602,
-          "percentile": 66.7,
-          "weighted": 20
+          "raw_value": 0,
+          "percentile": 50,
+          "weighted": 15
         },
         "eviction_rate": {
           "raw_value": 0.7854,
-          "percentile": 0,
-          "weighted": 0
+          "percentile": 50,
+          "weighted": 12.5
         },
         "rent_board_petitions": {
           "raw_value": 2.3,
-          "percentile": 0,
-          "weighted": 0
+          "percentile": 50,
+          "weighted": 10
         },
         "complaint_density": {
           "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
+          "percentile": 50,
+          "weighted": 7.5
         },
         "permit_investment": {
-          "raw_value": 1.9887,
-          "percentile": 100,
-          "weighted": 10
+          "raw_value": 0,
+          "percentile": 50,
+          "weighted": 5
         }
       },
       "record_counts": {
-        "dbi_complaints": 5,
+        "dbi_complaints": 0,
         "eviction_notices": 26,
         "rent_board_petitions": 23,
         "three_eleven_cases": 0,
-        "building_permits": 6
-      }
-    },
-    {
-      "id": "brian-sam-hunt",
-      "name": "Brian & Sam Hunt",
-      "slug": "brian-sam-hunt",
-      "total_units": 2,
-      "composite_score": 70,
-      "insufficient_data": false,
-      "signals": {
-        "dbi_violations": {
-          "raw_value": 0.1262,
-          "percentile": 33.3,
-          "weighted": 10
-        },
-        "eviction_rate": {
-          "raw_value": 0,
-          "percentile": 100,
-          "weighted": 25
-        },
-        "rent_board_petitions": {
-          "raw_value": 0,
-          "percentile": 100,
-          "weighted": 20
-        },
-        "complaint_density": {
-          "raw_value": 0,
-          "percentile": 100,
-          "weighted": 15
-        },
-        "permit_investment": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
-        }
-      },
-      "record_counts": {
-        "dbi_complaints": 13,
-        "eviction_notices": 0,
-        "rent_board_petitions": 0,
-        "three_eleven_cases": 0,
         "building_permits": 0
-      }
-    },
-    {
-      "id": "kaushik-dattani",
-      "name": "Kaushik Dattani / Dattani & Company",
-      "slug": "kaushik-dattani",
-      "total_units": 3,
-      "composite_score": 73.3,
-      "insufficient_data": false,
-      "signals": {
-        "dbi_violations": {
-          "raw_value": 0.0422,
-          "percentile": 100,
-          "weighted": 30
-        },
-        "eviction_rate": {
-          "raw_value": 0,
-          "percentile": 66.7,
-          "weighted": 16.67
-        },
-        "rent_board_petitions": {
-          "raw_value": 0,
-          "percentile": 66.7,
-          "weighted": 13.33
-        },
-        "complaint_density": {
-          "raw_value": 0,
-          "percentile": 66.7,
-          "weighted": 10
-        },
-        "permit_investment": {
-          "raw_value": 0.3191,
-          "percentile": 33.3,
-          "weighted": 3.33
-        }
-      },
-      "record_counts": {
-        "dbi_complaints": 7,
-        "eviction_notices": 0,
-        "rent_board_petitions": 0,
-        "three_eleven_cases": 0,
-        "building_permits": 3
       }
     },
     {
@@ -267,6 +141,48 @@
       "name": "Benny Chetcuti Jr.",
       "slug": "benny-chetcuti",
       "total_units": 0,
+      "composite_score": null,
+      "insufficient_data": true,
+      "signals": {
+        "dbi_violations": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "eviction_rate": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "rent_board_petitions": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "complaint_density": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "permit_investment": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        }
+      },
+      "record_counts": {
+        "dbi_complaints": 0,
+        "eviction_notices": 0,
+        "rent_board_petitions": 0,
+        "three_eleven_cases": 0,
+        "building_permits": 0
+      }
+    },
+    {
+      "id": "brian-sam-hunt",
+      "name": "Brian & Sam Hunt",
+      "slug": "brian-sam-hunt",
+      "total_units": 2,
       "composite_score": null,
       "insufficient_data": true,
       "signals": {
@@ -561,6 +477,48 @@
       "name": "Flynn Development Group",
       "slug": "flynn-development-group",
       "total_units": 0,
+      "composite_score": null,
+      "insufficient_data": true,
+      "signals": {
+        "dbi_violations": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "eviction_rate": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "rent_board_petitions": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "complaint_density": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "permit_investment": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        }
+      },
+      "record_counts": {
+        "dbi_complaints": 0,
+        "eviction_notices": 0,
+        "rent_board_petitions": 0,
+        "three_eleven_cases": 0,
+        "building_permits": 0
+      }
+    },
+    {
+      "id": "kaushik-dattani",
+      "name": "Kaushik Dattani / Dattani & Company",
+      "slug": "kaushik-dattani",
+      "total_units": 3,
       "composite_score": null,
       "insufficient_data": true,
       "signals": {
@@ -939,6 +897,48 @@
       "name": "Related Companies",
       "slug": "related-companies",
       "total_units": 0,
+      "composite_score": null,
+      "insufficient_data": true,
+      "signals": {
+        "dbi_violations": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "eviction_rate": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "rent_board_petitions": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "complaint_density": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "permit_investment": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        }
+      },
+      "record_counts": {
+        "dbi_complaints": 0,
+        "eviction_notices": 0,
+        "rent_board_petitions": 0,
+        "three_eleven_cases": 0,
+        "building_permits": 0
+      }
+    },
+    {
+      "id": "robert-imhoff",
+      "name": "Robert Imhoff / Landmark Realty",
+      "slug": "robert-imhoff",
+      "total_units": 3,
       "composite_score": null,
       "insufficient_data": true,
       "signals": {
