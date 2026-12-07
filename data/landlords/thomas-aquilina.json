@@ -39,7 +39,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-06T05:02:30.000",
+      "data_as_of": "2026-12-07T05:02:45.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -92,6 +92,6 @@
       "three_eleven_cases": 0,
       "building_permits": 0
     },
-    "scored_at": "2026-12-06T15:07:11.604Z"
+    "scored_at": "2026-12-07T18:16:18.578Z"
   }
 }
