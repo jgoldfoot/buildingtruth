@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T21:53:03.108Z",
+  "generated_at": "2026-12-11T22:48:43.637Z",
   "total_landlords": 28,
-  "scored_landlords": 2,
+  "scored_landlords": 3,
   "weights": {
     "dbi_violations": 0.3,
     "eviction_rate": 0.25,
@@ -19,12 +19,12 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.875,
+          "raw_value": 0,
           "percentile": 100,
           "weighted": 30
         },
         "eviction_rate": {
-          "raw_value": 0.7854,
+          "raw_value": 0,
           "percentile": 0,
           "weighted": 0
         },
@@ -39,17 +39,17 @@
           "weighted": 0
         },
         "permit_investment": {
-          "raw_value": 0,
+          "raw_value": 1.9887,
           "percentile": 100,
           "weighted": 10
         }
       },
       "record_counts": {
-        "dbi_complaints": 7,
-        "eviction_notices": 26,
+        "dbi_complaints": 0,
+        "eviction_notices": 0,
         "rent_board_petitions": 23,
         "three_eleven_cases": 0,
-        "building_permits": 0
+        "building_permits": 6
       }
     },
     {
@@ -57,11 +57,53 @@
       "name": "Robert Imhoff / Landmark Realty",
       "slug": "robert-imhoff",
       "total_units": 3,
+      "composite_score": 50,
+      "insufficient_data": false,
+      "signals": {
+        "dbi_violations": {
+          "raw_value": 0.5157,
+          "percentile": 50,
+          "weighted": 15
+        },
+        "eviction_rate": {
+          "raw_value": 0,
+          "percentile": 50,
+          "weighted": 12.5
+        },
+        "rent_board_petitions": {
+          "raw_value": 0,
+          "percentile": 50,
+          "weighted": 10
+        },
+        "complaint_density": {
+          "raw_value": 0,
+          "percentile": 50,
+          "weighted": 7.5
+        },
+        "permit_investment": {
+          "raw_value": 1.1611,
+          "percentile": 50,
+          "weighted": 5
+        }
+      },
+      "record_counts": {
+        "dbi_complaints": 78,
+        "eviction_notices": 0,
+        "rent_board_petitions": 0,
+        "three_eleven_cases": 0,
+        "building_permits": 7
+      }
+    },
+    {
+      "id": "kaushik-dattani",
+      "name": "Kaushik Dattani / Dattani & Company",
+      "slug": "kaushik-dattani",
+      "total_units": 3,
       "composite_score": 60,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 1.1529,
+          "raw_value": 1.0833,
           "percentile": 0,
           "weighted": 0
         },
@@ -81,17 +123,17 @@
           "weighted": 15
         },
         "permit_investment": {
-          "raw_value": 0,
+          "raw_value": 0.6667,
           "percentile": 0,
           "weighted": 0
         }
       },
       "record_counts": {
-        "dbi_complaints": 15,
+        "dbi_complaints": 13,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
-        "building_permits": 0
+        "building_permits": 2
       }
     },
     {
@@ -519,48 +561,6 @@
       "name": "Flynn Development Group",
       "slug": "flynn-development-group",
       "total_units": 0,
-      "composite_score": null,
-      "insufficient_data": true,
-      "signals": {
-        "dbi_violations": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
-        },
-        "eviction_rate": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
-        },
-        "rent_board_petitions": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
-        },
-        "complaint_density": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
-        },
-        "permit_investment": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
-        }
-      },
-      "record_counts": {
-        "dbi_complaints": 0,
-        "eviction_notices": 0,
-        "rent_board_petitions": 0,
-        "three_eleven_cases": 0,
-        "building_permits": 0
-      }
-    },
-    {
-      "id": "kaushik-dattani",
-      "name": "Kaushik Dattani / Dattani & Company",
-      "slug": "kaushik-dattani",
-      "total_units": 3,
       "composite_score": null,
       "insufficient_data": true,
       "signals": {
