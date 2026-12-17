@@ -396,128 +396,9 @@
   "eviction_notices": [],
   "rent_board_petitions": [],
   "three_eleven_cases": [],
-  "building_permits": [
-    {
-      "permit_number": "8110334",
-      "permit_type": "3",
-      "permit_type_definition": "additions alterations or repairs",
-      "permit_creation_date": "1981-12-07T00:00:00.000",
-      "block": "6524",
-      "lot": "019A",
-      "street_number": "3150",
-      "street_name": "26th",
-      "street_suffix": "St",
-      "status": "complete",
-      "status_date": "1983-03-04T00:00:00.000",
-      "filed_date": "1981-12-07T00:00:00.000",
-      "issued_date": "1981-12-18T00:00:00.000",
-      "completed_date": "1983-03-04T00:00:00.000",
-      "approved_date": "1981-12-16T00:00:00.000",
-      "estimated_cost": "10000.0",
-      "proposed_units": "6.0",
-      "plansets": "0",
-      "existing_occupancy": "R-1",
-      "proposed_occupancy": "H",
-      "last_permit_activity_date": "1981-12-16T00:00:00.000",
-      "application_submission_method": "in-house",
-      "adu": "N",
-      "primary_address_flag": "Y",
-      "supervisor_district": "9",
-      "neighborhoods_analysis_boundaries": "Mission",
-      "zipcode": "94110",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.413116535,
-          37.749533129
-        ]
-      },
-      "point_source": "eas_address_point",
-      "record_id": "5239251771",
-      "data_as_of": "2025-08-07T23:55:01.000",
-      "data_loaded_at": "2025-08-08T03:30:43.448"
-    },
-    {
-      "permit_number": "8110848",
-      "permit_type": "3",
-      "permit_type_definition": "additions alterations or repairs",
-      "permit_creation_date": "1981-12-28T00:00:00.000",
-      "block": "6524",
-      "lot": "019A",
-      "street_number": "3150",
-      "street_name": "26th",
-      "street_suffix": "St",
-      "status": "complete",
-      "status_date": "1983-03-04T00:00:00.000",
-      "filed_date": "1981-12-28T00:00:00.000",
-      "issued_date": "1982-01-22T00:00:00.000",
-      "completed_date": "1983-03-04T00:00:00.000",
-      "approved_date": "1982-01-14T00:00:00.000",
-      "estimated_cost": "1500.0",
-      "proposed_units": "6.0",
-      "plansets": "0",
-      "proposed_occupancy": "H",
-      "last_permit_activity_date": "1982-01-14T00:00:00.000",
-      "application_submission_method": "in-house",
-      "adu": "N",
-      "primary_address_flag": "Y",
-      "supervisor_district": "9",
-      "neighborhoods_analysis_boundaries": "Mission",
-      "zipcode": "94110",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.413116535,
-          37.749533129
-        ]
-      },
-      "point_source": "eas_address_point",
-      "record_id": "5994251771",
-      "data_as_of": "2025-08-07T23:55:01.000",
-      "data_loaded_at": "2025-08-08T03:30:43.448"
-    },
-    {
-      "permit_number": "8110687",
-      "permit_type": "3",
-      "permit_type_definition": "additions alterations or repairs",
-      "permit_creation_date": "1981-12-18T00:00:00.000",
-      "block": "6524",
-      "lot": "019A",
-      "street_number": "3150",
-      "street_name": "26th",
-      "street_suffix": "St",
-      "status": "complete",
-      "status_date": "1983-03-04T00:00:00.000",
-      "filed_date": "1981-12-18T00:00:00.000",
-      "issued_date": "1982-01-06T00:00:00.000",
-      "completed_date": "1983-03-04T00:00:00.000",
-      "approved_date": "1981-12-30T00:00:00.000",
-      "estimated_cost": "4000.0",
-      "proposed_units": "0.0",
-      "plansets": "2",
-      "proposed_occupancy": "H",
-      "last_permit_activity_date": "1981-12-30T00:00:00.000",
-      "application_submission_method": "in-house",
-      "adu": "N",
-      "primary_address_flag": "Y",
-      "supervisor_district": "9",
-      "neighborhoods_analysis_boundaries": "Mission",
-      "zipcode": "94110",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.413116535,
-          37.749533129
-        ]
-      },
-      "point_source": "eas_address_point",
-      "record_id": "5827251771",
-      "data_as_of": "2025-08-07T23:55:01.000",
-      "data_loaded_at": "2025-08-08T03:30:43.448"
-    }
-  ],
+  "building_permits": [],
   "score": {
-    "composite_score": 25,
+    "composite_score": 17.5,
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
@@ -541,9 +422,9 @@
         "weighted": 3.75
       },
       "permit_investment": {
-        "raw_value": 3,
-        "percentile": 100,
-        "weighted": 10
+        "raw_value": 0,
+        "percentile": 25,
+        "weighted": 2.5
       }
     },
     "record_counts": {
@@ -551,8 +432,8 @@
       "eviction_notices": 0,
       "rent_board_petitions": 0,
       "three_eleven_cases": 0,
-      "building_permits": 3
+      "building_permits": 0
     },
-    "scored_at": "2026-12-16T16:41:00.743Z"
+    "scored_at": "2026-12-17T12:16:09.530Z"
   }
 }
