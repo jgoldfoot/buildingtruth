@@ -1027,10 +1027,110 @@
       "record_id": "1716935160860",
       "data_as_of": "2025-08-07T23:55:01.000",
       "data_loaded_at": "2025-08-08T03:30:43.448"
+    },
+    {
+      "permit_number": "8609421",
+      "permit_type": "3",
+      "permit_type_definition": "additions alterations or repairs",
+      "permit_creation_date": "1986-08-05T00:00:00.000",
+      "block": "3616",
+      "lot": "009",
+      "street_number": "3224",
+      "street_name": "22nd",
+      "street_suffix": "St",
+      "description": "insalling awning for barber shop 11 feet lenght.",
+      "status": "complete",
+      "status_date": "1986-10-23T00:00:00.000",
+      "filed_date": "1986-08-05T00:00:00.000",
+      "issued_date": "1986-10-10T00:00:00.000",
+      "completed_date": "1986-10-23T00:00:00.000",
+      "approved_date": "1986-09-04T00:00:00.000",
+      "number_of_existing_stories": "3",
+      "number_of_proposed_stories": "3",
+      "estimated_cost": "550.0",
+      "existing_use": "2 family dwelling",
+      "existing_units": "2.0",
+      "proposed_use": "2 family dwelling",
+      "proposed_units": "2.0",
+      "plansets": "2",
+      "existing_occupancy": "B-2,R-3",
+      "proposed_occupancy": "B-2,R-3",
+      "existing_construction_type": "5",
+      "existing_construction_type_description": "wood frame (5)",
+      "proposed_construction_type": "5",
+      "proposed_construction_type_description": "wood frame (5)",
+      "last_permit_activity_date": "1986-09-02T00:00:00.000",
+      "application_submission_method": "in-house",
+      "adu": "N",
+      "primary_address_flag": "Y",
+      "supervisor_district": "9",
+      "neighborhoods_analysis_boundaries": "Mission",
+      "zipcode": "94110",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -122.419552246,
+          37.755527381
+        ]
+      },
+      "point_source": "eas_address_point",
+      "record_id": "137686248496",
+      "data_as_of": "2025-08-07T23:55:01.000",
+      "data_loaded_at": "2025-08-08T03:30:43.448"
+    },
+    {
+      "permit_number": "8609422",
+      "permit_type": "3",
+      "permit_type_definition": "additions alterations or repairs",
+      "permit_creation_date": "1986-08-05T00:00:00.000",
+      "block": "3616",
+      "lot": "009",
+      "street_number": "3224",
+      "street_name": "22nd",
+      "street_suffix": "St",
+      "description": "installing awning for optical 11 ft. legnth.",
+      "status": "complete",
+      "status_date": "1986-11-26T00:00:00.000",
+      "filed_date": "1986-08-05T00:00:00.000",
+      "issued_date": "1986-08-28T00:00:00.000",
+      "completed_date": "1986-11-26T00:00:00.000",
+      "approved_date": "1986-08-22T00:00:00.000",
+      "number_of_existing_stories": "3",
+      "number_of_proposed_stories": "3",
+      "estimated_cost": "550.0",
+      "existing_use": "office",
+      "existing_units": "2.0",
+      "proposed_use": "office",
+      "proposed_units": "2.0",
+      "plansets": "2",
+      "existing_occupancy": "B-2,R-3",
+      "proposed_occupancy": "R-3,B-2",
+      "existing_construction_type": "3",
+      "existing_construction_type_description": "constr type 3",
+      "proposed_construction_type": "3",
+      "proposed_construction_type_description": "constr type 3",
+      "last_permit_activity_date": "1986-08-21T00:00:00.000",
+      "application_submission_method": "in-house",
+      "adu": "N",
+      "primary_address_flag": "Y",
+      "supervisor_district": "9",
+      "neighborhoods_analysis_boundaries": "Mission",
+      "zipcode": "94110",
+      "location": {
+        "type": "Point",
+        "coordinates": [
+          -122.419552246,
+          37.755527381
+        ]
+      },
+      "point_source": "eas_address_point",
+      "record_id": "137688248496",
+      "data_as_of": "2025-08-07T23:55:01.000",
+      "data_loaded_at": "2025-08-08T03:30:43.448"
     }
   ],
   "score": {
-    "composite_score": 72.5,
+    "composite_score": 75,
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
@@ -1054,9 +1154,9 @@
         "weighted": 11.25
       },
       "permit_investment": {
-        "raw_value": 0.6667,
-        "percentile": 50,
-        "weighted": 5
+        "raw_value": 0.0345,
+        "percentile": 75,
+        "weighted": 7.5
       }
     },
     "record_counts": {
@@ -1064,8 +1164,8 @@
       "eviction_notices": 0,
       "rent_board_petitions": 0,
       "three_eleven_cases": 0,
-      "building_permits": 2
+      "building_permits": 4
     },
-    "scored_at": "2026-12-17T12:16:09.519Z"
+    "scored_at": "2026-12-18T11:55:33.556Z"
   }
 }

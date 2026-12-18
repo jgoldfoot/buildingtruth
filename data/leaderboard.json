@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:16:09.510Z",
+  "generated_at": "2026-12-18T11:55:33.549Z",
   "total_landlords": 28,
   "scored_landlords": 5,
   "weights": {
@@ -15,7 +15,7 @@
       "name": "Thomas Aquilina",
       "slug": "thomas-aquilina",
       "total_units": 1,
-      "composite_score": 17.5,
+      "composite_score": 25,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
@@ -39,9 +39,9 @@
           "weighted": 3.75
         },
         "permit_investment": {
-          "raw_value": 0,
-          "percentile": 25,
-          "weighted": 2.5
+          "raw_value": 3,
+          "percentile": 100,
+          "weighted": 10
         }
       },
       "record_counts": {
@@ -49,7 +49,7 @@
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
-        "building_permits": 0
+        "building_permits": 3
       }
     },
     {
@@ -57,7 +57,7 @@
       "name": "Trinity Properties",
       "slug": "trinity-properties",
       "total_units": 2,
-      "composite_score": 40,
+      "composite_score": 35,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
@@ -81,9 +81,9 @@
           "weighted": 0
         },
         "permit_investment": {
-          "raw_value": 1.9887,
-          "percentile": 100,
-          "weighted": 10
+          "raw_value": 0,
+          "percentile": 50,
+          "weighted": 5
         }
       },
       "record_counts": {
@@ -91,7 +91,7 @@
         "eviction_notices": 26,
         "rent_board_petitions": 23,
         "three_eleven_cases": 0,
-        "building_permits": 6
+        "building_permits": 0
       }
     },
     {
@@ -99,7 +99,7 @@
       "name": "Robert Imhoff / Landmark Realty",
       "slug": "robert-imhoff",
       "total_units": 3,
-      "composite_score": 52.5,
+      "composite_score": 47.5,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
@@ -123,9 +123,9 @@
           "weighted": 7.5
         },
         "permit_investment": {
-          "raw_value": 1.1611,
-          "percentile": 75,
-          "weighted": 7.5
+          "raw_value": 0,
+          "percentile": 25,
+          "weighted": 2.5
         }
       },
       "record_counts": {
@@ -133,7 +133,7 @@
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
-        "building_permits": 7
+        "building_permits": 0
       }
     },
     {
@@ -183,7 +183,7 @@
       "name": "Kaushik Dattani / Dattani & Company",
       "slug": "kaushik-dattani",
       "total_units": 3,
-      "composite_score": 72.5,
+      "composite_score": 75,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
@@ -207,9 +207,9 @@
           "weighted": 11.25
         },
         "permit_investment": {
-          "raw_value": 0.6667,
-          "percentile": 50,
-          "weighted": 5
+          "raw_value": 0.0345,
+          "percentile": 75,
+          "weighted": 7.5
         }
       },
       "record_counts": {
@@ -217,7 +217,7 @@
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
-        "building_permits": 2
+        "building_permits": 4
       }
     },
     {
