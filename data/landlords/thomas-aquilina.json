@@ -39,7 +39,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-19T05:06:47.000",
+      "data_as_of": "2026-12-20T05:03:37.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -77,7 +77,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-19T05:06:47.000",
+      "data_as_of": "2026-12-20T05:03:37.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -115,7 +115,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-19T05:06:47.000",
+      "data_as_of": "2026-12-20T05:03:37.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -153,7 +153,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-19T05:06:47.000",
+      "data_as_of": "2026-12-20T05:03:37.000",
       ":@computed_region_yftq_j783": "2",
       ":@computed_region_jx4q_fizf": "7",
       ":@computed_region_ajp5_b2md": "20",
@@ -170,13 +170,13 @@
   "three_eleven_cases": [],
   "building_permits": [],
   "score": {
-    "composite_score": 22.5,
+    "composite_score": 15,
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
         "raw_value": 2,
-        "percentile": 25,
-        "weighted": 7.5
+        "percentile": 0,
+        "weighted": 0
       },
       "eviction_rate": {
         "raw_value": 0,
@@ -206,6 +206,6 @@
       "three_eleven_cases": 0,
       "building_permits": 0
     },
-    "scored_at": "2026-12-20T11:33:43.487Z"
+    "scored_at": "2026-12-21T14:04:09.606Z"
   }
 }
