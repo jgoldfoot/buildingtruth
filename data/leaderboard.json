@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:22:46.366Z",
+  "generated_at": "2026-12-23T13:02:09.735Z",
   "total_landlords": 28,
-  "scored_landlords": 5,
+  "scored_landlords": 4,
   "weights": {
     "dbi_violations": 0.3,
     "eviction_rate": 0.25,
@@ -15,13 +15,13 @@
       "name": "Trinity Properties",
       "slug": "trinity-properties",
       "total_units": 2,
-      "composite_score": 2.5,
+      "composite_score": 10,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 2.25,
-          "percentile": 0,
-          "weighted": 0
+          "raw_value": 0.875,
+          "percentile": 33.3,
+          "weighted": 10
         },
         "eviction_rate": {
           "raw_value": 0.7854,
@@ -40,12 +40,12 @@
         },
         "permit_investment": {
           "raw_value": 0,
-          "percentile": 25,
-          "weighted": 2.5
+          "percentile": 0,
+          "weighted": 0
         }
       },
       "record_counts": {
-        "dbi_complaints": 9,
+        "dbi_complaints": 7,
         "eviction_notices": 26,
         "rent_board_petitions": 23,
         "three_eleven_cases": 0,
@@ -53,45 +53,45 @@
       }
     },
     {
-      "id": "thomas-aquilina",
-      "name": "Thomas Aquilina",
-      "slug": "thomas-aquilina",
-      "total_units": 1,
-      "composite_score": 22.5,
+      "id": "kaushik-dattani",
+      "name": "Kaushik Dattani / Dattani & Company",
+      "slug": "kaushik-dattani",
+      "total_units": 3,
+      "composite_score": 43.3,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 2,
-          "percentile": 25,
-          "weighted": 7.5
+          "raw_value": 1.0833,
+          "percentile": 0,
+          "weighted": 0
         },
         "eviction_rate": {
           "raw_value": 0,
-          "percentile": 25,
-          "weighted": 6.25
+          "percentile": 66.7,
+          "weighted": 16.67
         },
         "rent_board_petitions": {
           "raw_value": 0,
-          "percentile": 25,
-          "weighted": 5
+          "percentile": 66.7,
+          "weighted": 13.33
         },
         "complaint_density": {
           "raw_value": 0,
-          "percentile": 25,
-          "weighted": 3.75
+          "percentile": 66.7,
+          "weighted": 10
         },
         "permit_investment": {
-          "raw_value": 0,
-          "percentile": 0,
-          "weighted": 0
+          "raw_value": 0.4258,
+          "percentile": 33.3,
+          "weighted": 3.33
         }
       },
       "record_counts": {
-        "dbi_complaints": 4,
+        "dbi_complaints": 13,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
-        "building_permits": 0
+        "building_permits": 6
       }
     },
     {
@@ -99,28 +99,28 @@
       "name": "Robert Imhoff / Landmark Realty",
       "slug": "robert-imhoff",
       "total_units": 3,
-      "composite_score": 62.5,
+      "composite_score": 50,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.4681,
-          "percentile": 75,
-          "weighted": 22.5
+          "raw_value": 0.2034,
+          "percentile": 66.7,
+          "weighted": 20
         },
         "eviction_rate": {
           "raw_value": 0,
-          "percentile": 50,
-          "weighted": 12.5
+          "percentile": 33.3,
+          "weighted": 8.33
         },
         "rent_board_petitions": {
           "raw_value": 0,
-          "percentile": 50,
-          "weighted": 10
+          "percentile": 33.3,
+          "weighted": 6.67
         },
         "complaint_density": {
           "raw_value": 0,
-          "percentile": 50,
-          "weighted": 7.5
+          "percentile": 33.3,
+          "weighted": 5
         },
         "permit_investment": {
           "raw_value": 1.3021,
@@ -129,7 +129,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 72,
+        "dbi_complaints": 22,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
@@ -137,53 +137,11 @@
       }
     },
     {
-      "id": "kaushik-dattani",
-      "name": "Kaushik Dattani / Dattani & Company",
-      "slug": "kaushik-dattani",
-      "total_units": 3,
-      "composite_score": 65,
-      "insufficient_data": false,
-      "signals": {
-        "dbi_violations": {
-          "raw_value": 0.8333,
-          "percentile": 50,
-          "weighted": 15
-        },
-        "eviction_rate": {
-          "raw_value": 0,
-          "percentile": 75,
-          "weighted": 18.75
-        },
-        "rent_board_petitions": {
-          "raw_value": 0,
-          "percentile": 75,
-          "weighted": 15
-        },
-        "complaint_density": {
-          "raw_value": 0,
-          "percentile": 75,
-          "weighted": 11.25
-        },
-        "permit_investment": {
-          "raw_value": 0.4258,
-          "percentile": 50,
-          "weighted": 5
-        }
-      },
-      "record_counts": {
-        "dbi_complaints": 5,
-        "eviction_notices": 0,
-        "rent_board_petitions": 0,
-        "three_eleven_cases": 0,
-        "building_permits": 6
-      }
-    },
-    {
       "id": "brian-sam-hunt",
       "name": "Brian & Sam Hunt",
       "slug": "brian-sam-hunt",
       "total_units": 2,
-      "composite_score": 97.5,
+      "composite_score": 96.7,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
@@ -208,8 +166,8 @@
         },
         "permit_investment": {
           "raw_value": 0.5,
-          "percentile": 75,
-          "weighted": 7.5
+          "percentile": 66.7,
+          "weighted": 6.67
         }
       },
       "record_counts": {
@@ -1065,6 +1023,48 @@
       "name": "Sophie & Jeffrey Lau",
       "slug": "sophie-jeffrey-lau",
       "total_units": 0,
+      "composite_score": null,
+      "insufficient_data": true,
+      "signals": {
+        "dbi_violations": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "eviction_rate": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "rent_board_petitions": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "complaint_density": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        },
+        "permit_investment": {
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
+        }
+      },
+      "record_counts": {
+        "dbi_complaints": 0,
+        "eviction_notices": 0,
+        "rent_board_petitions": 0,
+        "three_eleven_cases": 0,
+        "building_permits": 0
+      }
+    },
+    {
+      "id": "thomas-aquilina",
+      "name": "Thomas Aquilina",
+      "slug": "thomas-aquilina",
+      "total_units": 1,
       "composite_score": null,
       "insufficient_data": true,
       "signals": {

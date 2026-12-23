@@ -74,7 +74,7 @@
     }
   ],
   "score": {
-    "composite_score": 97.5,
+    "composite_score": 96.7,
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
@@ -99,8 +99,8 @@
       },
       "permit_investment": {
         "raw_value": 0.5,
-        "percentile": 75,
-        "weighted": 7.5
+        "percentile": 66.7,
+        "weighted": 6.67
       }
     },
     "record_counts": {
@@ -110,6 +110,6 @@
       "three_eleven_cases": 0,
       "building_permits": 1
     },
-    "scored_at": "2026-12-22T13:22:46.367Z"
+    "scored_at": "2026-12-23T13:02:09.739Z"
   }
 }
