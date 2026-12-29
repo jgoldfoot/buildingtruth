@@ -43,7 +43,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-28T05:05:23.000",
+      "data_as_of": "2026-12-29T05:02:42.000",
       ":@computed_region_yftq_j783": "5",
       ":@computed_region_jx4q_fizf": "1",
       ":@computed_region_ajp5_b2md": "32",
@@ -79,118 +79,7 @@
         ]
       },
       "point_source": "eas_address_point",
-      "data_as_of": "2026-12-28T05:05:23.000",
-      ":@computed_region_yftq_j783": "5",
-      ":@computed_region_jx4q_fizf": "1",
-      ":@computed_region_ajp5_b2md": "32",
-      ":@computed_region_bh8s_q3mv": "28858",
-      ":@computed_region_jwn9_ihcz": "16",
-      ":@computed_region_6qbp_sg9q": "16",
-      ":@computed_region_qgnn_b9vv": "6",
-      ":@computed_region_26cr_cadq": "3",
-      ":@computed_region_rxqg_mtj9": "10"
-    },
-    {
-      "complaint_number": "201310061",
-      "primary_key": "201310061",
-      "date_filed": "2013-06-27T00:00:00.000",
-      "block": "0154",
-      "lot": "027",
-      "street_number": "1964",
-      "street_name": "Larkin",
-      "street_suffix": "St",
-      "unit": "0.0",
-      "status": "not active",
-      "receiving_division": "Inspection Services",
-      "assigned_division": "Electrical Inspection Division",
-      "neighborhoods_analysis_boundaries": "Russian Hill",
-      "code_violation_desc": "Notice of Violation sent USPS on 17-Sept-13 stating:  Alteration of basement wiring without the benefit of an electrical permit.  Branch circuits for common storage areas fed from Unit #1964 panel.  Unapproved extension cord wiring throughout the basement.  (SFEC Code 89.120, 89.123, 89.124, 89.125, 89.126, & 89. 127)",
-      "supervisor_district": "3",
-      "zipcode": "94109",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.419797344,
-          37.795966982
-        ]
-      },
-      "point_source": "eas_address_point",
-      "data_as_of": "2026-12-28T05:05:23.000",
-      ":@computed_region_yftq_j783": "5",
-      ":@computed_region_jx4q_fizf": "1",
-      ":@computed_region_ajp5_b2md": "32",
-      ":@computed_region_bh8s_q3mv": "28858",
-      ":@computed_region_jwn9_ihcz": "16",
-      ":@computed_region_6qbp_sg9q": "16",
-      ":@computed_region_qgnn_b9vv": "6",
-      ":@computed_region_26cr_cadq": "3",
-      ":@computed_region_rxqg_mtj9": "10"
-    },
-    {
-      "complaint_number": "201310064",
-      "primary_key": "201310064",
-      "date_filed": "2013-06-27T00:00:00.000",
-      "block": "0154",
-      "lot": "027",
-      "street_number": "1964",
-      "street_name": "Larkin",
-      "street_suffix": "St",
-      "unit": "0.0",
-      "status": "not active",
-      "receiving_division": "Inspection Services",
-      "assigned_division": "Plumbing Inspection Division",
-      "neighborhoods_analysis_boundaries": "Russian Hill",
-      "work_without_permit": "Y",
-      "code_violation_desc": "A complaint has been filed with thie Plumbing Inspection Division regarding possible plumbing work without permit. 1) SAS piping. 2) Bathroom installation. Access required to all storage areas and mechnical rooms.",
-      "supervisor_district": "3",
-      "zipcode": "94109",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.419797344,
-          37.795966982
-        ]
-      },
-      "point_source": "eas_address_point",
-      "data_as_of": "2026-12-28T05:05:23.000",
-      ":@computed_region_yftq_j783": "5",
-      ":@computed_region_jx4q_fizf": "1",
-      ":@computed_region_ajp5_b2md": "32",
-      ":@computed_region_bh8s_q3mv": "28858",
-      ":@computed_region_jwn9_ihcz": "16",
-      ":@computed_region_6qbp_sg9q": "16",
-      ":@computed_region_qgnn_b9vv": "6",
-      ":@computed_region_26cr_cadq": "3",
-      ":@computed_region_rxqg_mtj9": "10"
-    },
-    {
-      "complaint_number": "201310061",
-      "primary_key": "201310061",
-      "date_filed": "2013-06-27T00:00:00.000",
-      "block": "0154",
-      "lot": "027",
-      "street_number": "1964",
-      "street_name": "Larkin",
-      "street_suffix": "St",
-      "unit": "0.0",
-      "status": "not active",
-      "receiving_division": "Inspection Services",
-      "assigned_division": "Electrical Inspection Division",
-      "neighborhoods_analysis_boundaries": "Russian Hill",
-      "work_without_permit": "Y",
-      "unsafe_building": "Y",
-      "code_violation_desc": "Alteration of basement wiring without the benefit of an electrical permit.  Branch circuits for common storage areas fed from Unit #1964 panel.  Unapproved extension cord wiring throughout the basement.  (SFEC Code 89.120, 89.123, 89.124, 89.125, 89.126, & 89. 127)",
-      "supervisor_district": "3",
-      "zipcode": "94109",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.419797344,
-          37.795966982
-        ]
-      },
-      "point_source": "eas_address_point",
-      "data_as_of": "2026-12-28T05:05:23.000",
+      "data_as_of": "2026-12-29T05:02:42.000",
       ":@computed_region_yftq_j783": "5",
       ":@computed_region_jx4q_fizf": "1",
       ":@computed_region_ajp5_b2md": "32",
@@ -262,7 +151,7 @@
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
-        "raw_value": 0.2434,
+        "raw_value": 0.25,
         "percentile": 33.3,
         "weighted": 10
       },
@@ -288,12 +177,12 @@
       }
     },
     "record_counts": {
-      "dbi_complaints": 5,
+      "dbi_complaints": 2,
       "eviction_notices": 0,
       "rent_board_petitions": 0,
       "three_eleven_cases": 0,
       "building_permits": 1
     },
-    "scored_at": "2026-12-28T15:26:42.053Z"
+    "scored_at": "2026-12-29T14:29:34.789Z"
   }
 }

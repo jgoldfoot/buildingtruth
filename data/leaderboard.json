@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:26:42.051Z",
+  "generated_at": "2026-12-29T14:29:34.787Z",
   "total_landlords": 28,
   "scored_landlords": 4,
   "weights": {
@@ -19,7 +19,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.3116,
+          "raw_value": 0.3668,
           "percentile": 0,
           "weighted": 0
         },
@@ -45,7 +45,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 19,
+        "dbi_complaints": 47,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
@@ -71,7 +71,7 @@
           "weighted": 0
         },
         "rent_board_petitions": {
-          "raw_value": 2.3,
+          "raw_value": 0,
           "percentile": 0,
           "weighted": 0
         },
@@ -89,7 +89,7 @@
       "record_counts": {
         "dbi_complaints": 0,
         "eviction_notices": 26,
-        "rent_board_petitions": 23,
+        "rent_board_petitions": 0,
         "three_eleven_cases": 0,
         "building_permits": 0
       }
@@ -103,7 +103,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.0873,
+          "raw_value": 0.1305,
           "percentile": 66.7,
           "weighted": 20
         },
@@ -123,17 +123,17 @@
           "weighted": 10
         },
         "permit_investment": {
-          "raw_value": 0.4258,
+          "raw_value": 0.3548,
           "percentile": 33.3,
           "weighted": 3.33
         }
       },
       "record_counts": {
-        "dbi_complaints": 9,
+        "dbi_complaints": 5,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
-        "building_permits": 6
+        "building_permits": 5
       }
     },
     {
@@ -145,7 +145,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.2434,
+          "raw_value": 0.25,
           "percentile": 33.3,
           "weighted": 10
         },
@@ -171,7 +171,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 5,
+        "dbi_complaints": 2,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
