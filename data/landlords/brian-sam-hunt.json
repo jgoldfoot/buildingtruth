@@ -17,80 +17,7 @@
       "units": null
     }
   ],
-  "dbi_complaints": [
-    {
-      "complaint_number": "201081046",
-      "primary_key": "201081046",
-      "date_filed": "2010-12-02T00:00:00.000",
-      "block": "0154",
-      "lot": "027",
-      "street_number": "1964",
-      "street_name": "Larkin",
-      "street_suffix": "St",
-      "unit": "0.0",
-      "status": "not active",
-      "receiving_division": "Plumbing Inspection Division",
-      "assigned_division": "Plumbing Inspection Division",
-      "neighborhoods_analysis_boundaries": "Russian Hill",
-      "code_violation_desc": "Water heater installed w/o permit (2007 CPC Chapter 1 & 5).  Next communicatioin from City Attorney's office.",
-      "supervisor_district": "3",
-      "zipcode": "94109",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.419797344,
-          37.795966982
-        ]
-      },
-      "point_source": "eas_address_point",
-      "data_as_of": "2026-12-29T05:02:42.000",
-      ":@computed_region_yftq_j783": "5",
-      ":@computed_region_jx4q_fizf": "1",
-      ":@computed_region_ajp5_b2md": "32",
-      ":@computed_region_bh8s_q3mv": "28858",
-      ":@computed_region_jwn9_ihcz": "16",
-      ":@computed_region_6qbp_sg9q": "16",
-      ":@computed_region_qgnn_b9vv": "6",
-      ":@computed_region_26cr_cadq": "3",
-      ":@computed_region_rxqg_mtj9": "10"
-    },
-    {
-      "complaint_number": "201081046",
-      "primary_key": "201081046",
-      "date_filed": "2010-12-02T00:00:00.000",
-      "block": "0154",
-      "lot": "027",
-      "street_number": "1964",
-      "street_name": "Larkin",
-      "street_suffix": "St",
-      "unit": "0.0",
-      "status": "not active",
-      "receiving_division": "Plumbing Inspection Division",
-      "assigned_division": "Plumbing Inspection Division",
-      "neighborhoods_analysis_boundaries": "Russian Hill",
-      "code_violation_desc": "Water heater installed w/o permit (2007 CPC Chapter 1 & 6).  Pay fine/penalty, get permit and call for inspection.",
-      "supervisor_district": "3",
-      "zipcode": "94109",
-      "location": {
-        "type": "Point",
-        "coordinates": [
-          -122.419797344,
-          37.795966982
-        ]
-      },
-      "point_source": "eas_address_point",
-      "data_as_of": "2026-12-29T05:02:42.000",
-      ":@computed_region_yftq_j783": "5",
-      ":@computed_region_jx4q_fizf": "1",
-      ":@computed_region_ajp5_b2md": "32",
-      ":@computed_region_bh8s_q3mv": "28858",
-      ":@computed_region_jwn9_ihcz": "16",
-      ":@computed_region_6qbp_sg9q": "16",
-      ":@computed_region_qgnn_b9vv": "6",
-      ":@computed_region_26cr_cadq": "3",
-      ":@computed_region_rxqg_mtj9": "10"
-    }
-  ],
+  "dbi_complaints": [],
   "eviction_notices": [],
   "rent_board_petitions": [],
   "three_eleven_cases": [],
@@ -147,13 +74,13 @@
     }
   ],
   "score": {
-    "composite_score": 76.7,
+    "composite_score": 96.7,
     "insufficient_data": false,
     "signals": {
       "dbi_violations": {
-        "raw_value": 0.25,
-        "percentile": 33.3,
-        "weighted": 10
+        "raw_value": 0,
+        "percentile": 100,
+        "weighted": 30
       },
       "eviction_rate": {
         "raw_value": 0,
@@ -177,12 +104,12 @@
       }
     },
     "record_counts": {
-      "dbi_complaints": 2,
+      "dbi_complaints": 0,
       "eviction_notices": 0,
       "rent_board_petitions": 0,
       "three_eleven_cases": 0,
       "building_permits": 1
     },
-    "scored_at": "2026-12-30T13:34:47.738Z"
+    "scored_at": "2026-12-31T13:49:42.772Z"
   }
 }
