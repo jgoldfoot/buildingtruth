@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:49:42.769Z",
+  "generated_at": "2027-01-01T14:28:13.907Z",
   "total_landlords": 28,
   "scored_landlords": 4,
   "weights": {
@@ -15,16 +15,16 @@
       "name": "Trinity Properties",
       "slug": "trinity-properties",
       "total_units": 2,
-      "composite_score": 10,
+      "composite_score": 0,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.875,
-          "percentile": 33.3,
-          "weighted": 10
+          "raw_value": 0,
+          "percentile": 0,
+          "weighted": 0
         },
         "eviction_rate": {
-          "raw_value": 0,
+          "raw_value": 0.7854,
           "percentile": 0,
           "weighted": 0
         },
@@ -45,8 +45,8 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 7,
-        "eviction_notices": 0,
+        "dbi_complaints": 0,
+        "eviction_notices": 26,
         "rent_board_petitions": 23,
         "three_eleven_cases": 0,
         "building_permits": 0
@@ -57,13 +57,13 @@
       "name": "Robert Imhoff / Landmark Realty",
       "slug": "robert-imhoff",
       "total_units": 3,
-      "composite_score": 30,
+      "composite_score": 40,
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 1.5,
-          "percentile": 0,
-          "weighted": 0
+          "raw_value": 0,
+          "percentile": 33.3,
+          "weighted": 10
         },
         "eviction_rate": {
           "raw_value": 0,
@@ -87,7 +87,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 18,
+        "dbi_complaints": 0,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
@@ -103,7 +103,7 @@
       "insufficient_data": false,
       "signals": {
         "dbi_violations": {
-          "raw_value": 0.8333,
+          "raw_value": 0,
           "percentile": 66.7,
           "weighted": 20
         },
@@ -129,7 +129,7 @@
         }
       },
       "record_counts": {
-        "dbi_complaints": 10,
+        "dbi_complaints": 0,
         "eviction_notices": 0,
         "rent_board_petitions": 0,
         "three_eleven_cases": 0,
